@@ -1,0 +1,53 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(255, 255, 240);
+    text-align: center;
+    margin: 20;
+}
+
+h1{
+    color: rgb(214, 171, 107);
+}
+
+button{
+    padding: 4px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: burlywood;
+    color: rgb(23, 12, 66);
+    cursor: pointer;
+}
+
+button:disabled{
+    background-color: rgb(186, 152, 107);
+    cursor: not-allowed;
+}
+
+#resultadosBusca{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 70px;
+    gap: 40px;
+}
+
+.card{
+    background-color: rgb(255, 255, 220);
+    border: 1px solid rgb(177, 157, 94);
+    border-radius: 30px;
+    width: 250px;
+    padding: 10px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 4px;
+}
+
+.disponivel{
+    color: rgb(0, 212, 0);
+}
+
+.indisponivel{
+    color: red;
+}
